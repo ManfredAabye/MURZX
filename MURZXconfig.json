@@ -1,0 +1,48 @@
+{
+  "MURZXBackPic": {
+    "display": 2,
+    "image_path": "D:/TransparentDesktopWetter/MURZX3.png",
+    "click_through": true,
+    "alpha": 0.5,
+    "size": {
+      "width": 0,
+      "height": 0
+    }
+  },
+  "MURZXSpeed": {
+    "display": 2,
+    "position": "top_left",
+    "margin": 20,
+    "query_interval_seconds": 5,
+    "size": {
+      "width": 350,
+      "height": 220
+    }
+  },
+  "MURZXHarddisk": {
+    "display": 2,
+    "position": "bottom_left",
+    "margin": 20,
+    "query_interval_seconds": 120,
+    "size": {
+      "width": 420,
+      "height": 260
+    }
+  },
+  "MURZXWeather": {
+    "display": 2,
+    "position": "top_right",
+    "margin": 20,
+    "query_interval_seconds": 1800,
+    "size": {
+      "width": 450,
+      "height": 320
+    },
+    "location": {
+      "name": "Bonn",
+      "lat": 50.7374,
+      "lon": 7.0982
+    }
+  },
+  "MURZXConfigurator": {}
+}
